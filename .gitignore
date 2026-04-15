@@ -1,0 +1,7 @@
+.vs/
+bin/
+obj/
+
+# Local configuration files with secrets
+appsettings.Local.json
+*.Local.json
